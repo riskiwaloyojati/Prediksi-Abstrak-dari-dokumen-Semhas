@@ -1,0 +1,9 @@
+perbandingan,peran,metrik,N,U>,U<,U=,selisih_rerata,selisih_median
+S2 vs S1,pembanding utama,ROUGE-1,60,80.0,20.0,0.0,3.89,4.04
+S2 vs S1,pembanding utama,ROUGE-2,60,81.67,18.33,0.0,2.39,2.77
+S2 vs S1,pembanding utama,ROUGE-L,60,83.33,16.67,0.0,3.08,4.2
+S2 vs S1,pembanding utama,BERTScore,60,83.33,16.67,0.0,1.78,1.64
+S2 vs S0,pembanding tambahan,ROUGE-1,60,65.0,35.0,0.0,1.69,2.5
+S2 vs S0,pembanding tambahan,ROUGE-2,60,80.0,20.0,0.0,2.1,2.6
+S2 vs S0,pembanding tambahan,ROUGE-L,60,70.0,30.0,0.0,1.7,2.31
+S2 vs S0,pembanding tambahan,BERTScore,60,78.33,21.67,0.0,1.16,1.23

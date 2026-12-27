@@ -1,0 +1,5 @@
+,terhadap teks sumber (512 token),terhadap BAB I+III+IV penuh
+1-gram,41.46,4.54
+2-gram,82.26,39.31
+3-gram,92.56,66.29
+4-gram,95.98,79.81
